@@ -1,0 +1,12 @@
+Actors:
+- Student
+- GraduateStudent
+- Instructor
+
+Use Cases:
+- View course list
+- Register for course
+- Drop course
+- Prevent duplicate registration
+- Calculate tuition
+- Assign instructor to course

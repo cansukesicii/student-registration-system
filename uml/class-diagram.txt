@@ -1,0 +1,15 @@
+Classes:
+- Student
+- GraduateStudent extends Student
+- Course
+- Instructor
+- Registration
+- CourseCatalog
+- Registrable (interface)
+
+Relationships:
+- Student implements Registrable
+- GraduateStudent overrides calculateTuition()
+- CourseCatalog manages Course
+- Registration links Student and Course
+- Instructor assigned to Course
